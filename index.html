@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07190d">
+<title>The Secret Garden | Good Food • Good Vibes</title>
+<meta name="description" content="Welcome to The Secret Garden. Discover our food, drinks and beautiful garden atmosphere.">
+
+<style>
+:root {
+  --green: #07190d;
+  --green2: #102b19;
+  --gold: #d9ad55;
+  --cream: #fff3d6;
+}
+* { box-sizing: border-box; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--green);
+  color: var(--cream);
+  font-family: Georgia, serif;
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(5,20,10,.96);
+  border-bottom: 1px solid var(--gold);
+  padding: 16px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo { color: var(--gold); font-size: 23px; font-style: italic; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; }
+nav a {
+  color: var(--cream);
+  text-decoration: none;
+  font-size: 14px;
+}
+nav a:hover { color: var(--gold); }
+.hero {
+  min-height: 590px;
+  padding: 90px 20px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background: linear-gradient(rgba(3,16,7,.68),rgba(3,16,7,.88)),
+  url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600') center/cover;
+}
+.hero h1 {
+  color: var(--gold);
+  font-size: clamp(48px, 9vw, 85px);
+  margin: 10px 0;
+}
+.hero p { font-size: 20px; }
+.eyebrow { color: var(--gold); letter-spacing: 5px; }
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: #15200f;
+  padding: 14px 27px;
+  margin: 12px 5px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.btn.outline {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+}
+section { padding: 75px 7%; }
+.section-title {
+  text-align: center;
+  color: var(--gold);
+  font-size: 38px;
+  margin: 0 0 12px;
+}
+.subtitle {
+  text-align: center;
+  color: #d4c9ae;
+  margin-bottom: 40px;
+}
+.about {
+  text-align: center;
+  max-width: 750px;
+  margin: auto;
+  line-height: 1.9;
+  font-size: 18px;
+}
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 22px;
+  max-width: 1050px;
+  margin: auto;
+}
+.menu-card {
+  border: 1px solid var(--gold);
+  border-radius: 16px;
+  padding: 25px;
+  background: linear-gradient(145deg,#112c19,#07170d);
+}
+.menu-card h3 {
+  color: var(--gold);
+  text-align: center;
+  font-size: 27px;
+  margin-top: 0;
+}
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px dotted #9c8550;
+  font-size: 16px;
+}
+.price { color: var(--gold); white-space: nowrap; }
+.extras {
+  max-width: 650px;
+  margin: 25px auto 0;
+  border: 2px solid var(--gold);
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+}
+.gallery img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid var(--gold);
+}
+.hours {
+  text-align: center;
+  background: var(--green2);
+  border-top: 1px solid var(--gold);
+  border-bottom: 1px solid var(--gold);
+}
+.hours strong { color: var(--gold); font-size: 25px; }
+.contact {
+  text-align: center;
+  line-height: 2;
+}
+footer {
+  text-align: center;
+  padding: 28px;
+  color: var(--gold);
+  border-top: 1px solid var(--gold);
+  font-style: italic;
+}
+@media(max-width:650px) {
+  header { flex-direction: column; gap: 13px; }
+  nav { justify-content: center; gap: 14px; }
+  .menu-grid { grid-template-columns: 1fr; }
+  .gallery { grid-template-columns: repeat(2,1fr); }
+  .gallery img { height: 160px; }
+  section { padding: 55px 5%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🌿 The Secret Garden</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#hours">Hours</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div>
+    <div class="eyebrow">WELCOME TO</div>
+    <h1>The Secret Garden</h1>
+    <p>Good Food • Good Vibes</p>
+    <p>Discover a little taste of paradise.</p>
+    <a class="btn" href="#menu">Explore Our Menu</a>
+    <a class="btn outline" href="#contact">Contact Us</a>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Our Story</h2>
+  <p class="about">
+    Welcome to The Secret Garden, a place to enjoy delicious
+    food, refreshing drinks and wonderful moments.
+    Come relax, enjoy the atmosphere and make every visit special.
+  </p>
+</section>
+
+<section id="menu">
+  <h2 class="section-title">Our Menu</h2>
+  <p class="subtitle">Something delicious for everyone</p>
+
+  <div class="menu-grid">
+
+    <div class="menu-card">
+      <h3>Food & Snacks</h3>
+      <div class="menu-item"><span>Saj jebni</span><b class="price">$4</b></div>
+      <div class="menu-item"><span>Saj zaatar</span><b class="price">$2</b></div>
+      <div class="menu-item"><span>Saj habash w jebni</span><b class="price">$4</b></div>
+      <div class="menu-item"><span>Saj Nutella</span><b class="price">$4</b></div>
+      <div class="menu-item"><span>Chicken burger</span><b class="price">$6</b></div>
+      <div class="menu-item"><span>Hamburger</span><b class="price">$8</b></div>
+    </div>
+
+    <div class="menu-card">
+      <h3>Cold Drinks</h3>
+      <div class="menu-item"><span>Water</span><b class="price">$1</b></div>
+      <div class="menu-item"><span>Pepsi</span><b class="price">$2</b></div>
+      <div class="menu-item"><span>Laziza</span><b class="price">$3</b></div>
+      <div class="menu-item"><span>Energy drink</span><b class="price">$3</b></div>
+      <div class="menu-item"><span>Freez</span><b class="price">$3</b></div>
+      <div class="menu-item"><span>Ice coffee</span><b class="price">$3</b></div>
+      <div class="menu-item"><span>Sparkling water</span><b class="price">$3</b></div>
+      <div class="menu-item"><span>Fresh orange</span><b class="price">$4</b></div>
+      <div class="menu-item"><span>Fresh lemonade</span><b class="price">$4</b></div>
+    </div>
+
+    <div class="menu-card">
+      <h3>Hot Drinks</h3>
+      <div class="menu-item"><span>Hot chocolate</span><b class="price">$3</b></div>
+      <div class="menu-item"><span>Sahlab</span><b class="price">$3</b></div>
+      <div class="menu-item"><span>Small tea pot</span><b class="price">$3</b></div>
+      <div class="menu-item"><span>Small Turkish coffee</span><b class="price">$3</b></div>
+      <div class="menu-item"><span>Nescafé</span><b class="price">$3</b></div>
+      <div class="menu-item"><span>Cuppcino</span><b class="price">$3</b></div>
+      <div class="menu-item"><span>Starbucks flavors</span><b class="price">$4</b></div>
+      <div class="menu-item"><span>Zhorat</span><b class="price">$3</b></div>
+    </div>
+
+  </div>
+
+  <div class="menu-card extras">
+    <h3>✨ Extras ✨</h3>
+    <div class="menu-item"><span>Shisha</span><b class="price">$8</b></div>
+    <div class="menu-item"><span>Hatab wa nar</span><b class="price">$20</b></div>
+    <div class="menu-item"><span>Jazar w hamod</span><b class="price">$5</b></div>
+    <div class="menu-item"><span>Mokasarat</span><b class="price">$5</b></div>
+    <div class="menu-item"><span>Marshmallow</span><b class="price">$5</b></div>
+  </div>
+</section>
+
+<section class="hours" id="hours">
+  <h2 class="section-title">Opening Hours</h2>
+  <p>We look forward to welcoming you!</p>
+  <strong>3:00 PM – 12 Midnight</strong>
+</section>
+
+<section id="gallery">
+  <h2 class="section-title">Our Gallery</h2>
+  <p class="subtitle">A glimpse of The Secret Garden</p>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600" alt="Restaurant dining">
+    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600" alt="Delicious food">
+    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600" alt="Restaurant interior">
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600" alt="Coffee">
+    <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=600" alt="Fresh food">
+    <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b6?w=600" alt="Restaurant dishes">
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">Visit The Secret Garden</h2>
+  <p>We would love to hear from you!</p>
+  <p><strong style="color:#d9ad55">Opening hours</strong><br>
+  3:00 PM – 12 Midnight</p>
+  <p>For reservations and enquiries, contact us:</p>
+  <a class="btn" href="https://wa.me/" target="_blank">WhatsApp Us</a>
+  <p style="color:#d9ad55">Add your Instagram and location here.</p>
+</section>
+</main>
+
+<footer>
+  🌿 Good Food ✦ Good Vibes ✦ The Secret Garden 🌿
+  <p>© 2026 The Secret Garden. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
